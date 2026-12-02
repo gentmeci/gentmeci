@@ -1,10 +1,19 @@
 # Gentjan Meçi
 
 Lawyer at [Meçi & Associates](https://meci.al), based in Tirana, Albania, with a focus on criminal defence.
-My [professional profile](https://meci.al/en/gentjan-meci/) describes my practice, education and contact details.
+Read about my practice, education and contact details in [Albanian](https://meci.al/gentjan-meci/) or [English](https://meci.al/en/gentjan-meci/).
 
 I also build practical, Albanian-first digital platforms for legal work, mobility,
 search and commerce.
+
+## Meçi & Associates
+
+Our bilingual website helps clients in Albania and abroad find the right legal service, prepare for a consultation and start a request online. Meçi Journal publishes practical guides and case analyses in plain language. Clients can follow their requests and exchange documents through their private case file.
+
+- Practice areas — [Shqip](https://meci.al/fushat-e-praktikes/) · [English](https://meci.al/services/)
+- Meçi Journal — [Shqip](https://meci.al/blog/) · [English](https://meci.al/insights/)
+- Contact the office — [Shqip](https://meci.al/kontakt/) · [English](https://meci.al/contact/)
+- [Client portal](https://meci.al/client-portal/)
 
 ## AskGenie Legal
 
@@ -25,7 +34,6 @@ review at every important step.
 
 - [SmartSearch](https://smartsearch.al) — Albanian listings, discovery and local services.
 - [MerrMakine](https://merrmakine.com) — a multilingual, multi-agency vehicle-rental marketplace.
-- [MEÇI & Associates](https://meci.al) — the law firm's public website and digital intake.
 - [MEÇI Olive Oil](https://vaj.al) — the producer's WordPress commerce website.
 
 ## Building principles
